@@ -1,0 +1,18 @@
+# Compensation Policy
+
+## Partial Fulfillment
+- Less than 50% fulfilled: offer full refund option
+- 50-75% fulfilled: 10% discount on fulfilled items
+- 75-95% fulfilled: 5% discount
+- Substitutions count toward fulfillment percentage
+
+## Substitution Rules
+- Substitution must be equal or greater value
+- Customer must approve substitution (or auto-approve for similar items)
+- Upgrade substitutions: no additional charge
+- Downgrade substitutions: refund difference + 10% credit
+
+## Service Recovery
+- Late delivery (beyond promised date): 15% discount
+- Quality issues: full refund + 20% store credit
+- Repeat issues: upgrade customer tier temporarily

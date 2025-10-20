@@ -1,0 +1,18 @@
+# Backorder and Waitlist Policy
+
+## Backorder Guidelines
+- Maximum backorder wait time: 14 days
+- Customer must be notified within 24 hours
+- Priority customers (Gold+) get expedited backorder processing
+- Beyond 14 days: offer 10% discount or alternative
+
+## Waitlist Management
+- High-demand items: automatic waitlist enrollment
+- Waitlist priority based on customer tier and order timestamp
+- Notification when item becomes available
+- 48-hour reservation window after notification
+
+## Compensation for Delays
+- 5-7 day delay: 5% discount
+- 8-14 day delay: 10% discount
+- 15+ day delay: 15% discount + free shipping

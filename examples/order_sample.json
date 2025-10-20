@@ -1,0 +1,17 @@
+{
+  "order_id": "ORD-2025-10001",
+  "customer_id": "CUST-5432",
+  "items": [
+    {
+      "sku": "WIDGET-X100",
+      "quantity": 50,
+      "urgency": "high"
+    },
+    {
+      "sku": "GADGET-Z200",
+      "quantity": 30,
+      "urgency": "normal"
+    }
+  ],
+  "timestamp": "2025-10-19T21:00:00Z"
+}

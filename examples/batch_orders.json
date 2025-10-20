@@ -1,0 +1,40 @@
+{
+  "orders": [
+    {
+      "order_id": "ORD-2025-10001",
+      "customer_id": "CUST-5432",
+      "items": [
+        {
+          "sku": "WIDGET-X100",
+          "quantity": 30,
+          "urgency": "high"
+        }
+      ],
+      "timestamp": "2025-10-19T21:00:00Z"
+    },
+    {
+      "order_id": "ORD-2025-10002",
+      "customer_id": "CUST-1234",
+      "items": [
+        {
+          "sku": "WIDGET-X100",
+          "quantity": 40,
+          "urgency": "normal"
+        }
+      ],
+      "timestamp": "2025-10-19T21:00:05Z"
+    },
+    {
+      "order_id": "ORD-2025-10003",
+      "customer_id": "CUST-7890",
+      "items": [
+        {
+          "sku": "GADGET-Z200",
+          "quantity": 15,
+          "urgency": "low"
+        }
+      ],
+      "timestamp": "2025-10-19T21:00:10Z"
+    }
+  ]
+}

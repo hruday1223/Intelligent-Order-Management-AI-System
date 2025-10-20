@@ -1,0 +1,26 @@
+# Customer Tier Priority Rules
+
+## Platinum Tier
+- Highest priority in all allocation scenarios
+- Guaranteed allocation for in-stock items
+- First access to limited inventory
+- Minimum 95% fulfillment target
+- Premium substitution options offered first
+
+## Gold Tier
+- High priority, second only to Platinum
+- Priority over Silver and Bronze in conflicts
+- Minimum 85% fulfillment target
+- Access to standard substitutions
+- Eligible for loyalty bonuses
+
+## Silver Tier
+- Standard priority
+- Fair allocation based on availability
+- Minimum 70% fulfillment target
+- Standard substitution options
+
+## Bronze Tier
+- Base priority level
+- Best-effort allocation
+- Access to basic substitutions
